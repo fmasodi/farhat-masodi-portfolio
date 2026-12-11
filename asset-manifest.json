@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/farhat-masodi-portfolio/static/css/main.df6a7eab.css",
+    "main.js": "/farhat-masodi-portfolio/static/js/main.5a115003.js",
+    "static/js/111.ad1cef69.chunk.js": "/farhat-masodi-portfolio/static/js/111.ad1cef69.chunk.js",
+    "index.html": "/farhat-masodi-portfolio/index.html",
+    "main.df6a7eab.css.map": "/farhat-masodi-portfolio/static/css/main.df6a7eab.css.map",
+    "main.5a115003.js.map": "/farhat-masodi-portfolio/static/js/main.5a115003.js.map",
+    "111.ad1cef69.chunk.js.map": "/farhat-masodi-portfolio/static/js/111.ad1cef69.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.df6a7eab.css",
+    "static/js/main.5a115003.js"
+  ]
+}
